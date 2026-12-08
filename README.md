@@ -14,7 +14,7 @@ Retirement maths and NPS explained once, simply, in Hindi and regional languages
 
 ## The problem
 
-Retirement maths and NPS explained once, simply, in Hindi and regional languages — for readers who have never been given a straight answer.
+Retirement maths is explained badly or not at all in Hindi. NPS, annuities and withdrawal rules are where the confusion costs the most, and where the liability is highest.
 
 The long version — demand evidence, buyer, competitive read, unit economics, moat and go-to-market — is in [`PLAYBOOK.md`](PLAYBOOK.md).
 
