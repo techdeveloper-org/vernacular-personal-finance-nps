@@ -10,7 +10,7 @@
 | **Production effort** | 90–120 founder-hours **[A]** |
 | **Status** | Deferred. Real gap on NPS specifically; regulated-advice risk is the blocker |
 
-> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md#2-evidence-legend-read-this-before-trusting-any-number).
+> Evidence tags: **[S]** sourced · **[D]** directional · **[A]** our assumption. See the [playbook legend](README.md.
 
 ---
 
@@ -196,4 +196,4 @@ The NPS gap is real and someone will fill it. Two low-cost ways to hold the posi
 
 ---
 
-*Related: [Playbook README](https://github.com/techdeveloper-org/AI-Ebooks-India/blob/main/README.md) · [02 — Vernacular Layer](02-vernacular-edition-layer.md) · [04 — Freelancer GST/ITR](04-freelancer-gst-itr-guides.md) · [09 — Gen Z Finance](09-genz-personal-finance.md)*
+*Related: [Playbook README](README.md · [02 — Vernacular Layer](02-vernacular-edition-layer.md) · [04 — Freelancer GST/ITR](04-freelancer-gst-itr-guides.md) · [09 — Gen Z Finance](09-genz-personal-finance.md)*
